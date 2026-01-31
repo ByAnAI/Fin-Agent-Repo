@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1400" height="860" viewBox="0 0 1400 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .card { fill: #0f1a30; stroke: #2b3a5b; stroke-width: 2; rx: 14; }
+      .title { fill: #e7eefc; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; font-size: 18px; font-weight: 700; }
+      .text { fill: #c7d2fe; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; font-size: 14px; font-weight: 500; }
+      .muted { fill: #94a3b8; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; font-size: 12px; font-weight: 500; }
+      .pill { fill: #111c33; stroke: #2b3a5b; stroke-width: 1.6; rx: 10; }
+      .arrow { stroke: #a5b4fc; stroke-width: 2.2; fill: none; marker-end: url(#arrowhead); opacity: 0.95; }
+      .arrowMuted { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrowheadMuted); opacity: 0.9; }
+      .lane { fill: #0d1730; stroke: #243556; stroke-width: 2; rx: 16; }
+      .badge { fill: #1d2b50; stroke: #2b3a5b; stroke-width: 1.6; rx: 10; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#a5b4fc"/>
+    </marker>
+    <marker id="arrowheadMuted" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" x="0" y="0" width="1400" height="860" />
+
+  <!-- Header -->
+  <text class="title" x="40" y="48">Antigenic-AI Multi-Agent Crypto Market Reaction Prediction (Ultra-Low-Latency)</text>
+  <text class="muted" x="40" y="74">Event-level intelligence (antigens) + market microstructure + social/news stream ’ risk-gated predictions ’ automated execution</text>
+
+  <!-- Layer lanes -->
+  <rect class="lane" x="30" y="110" width="1340" height="140"/>
+  <rect class="lane" x="30" y="270" width="1340" height="135"/>
+  <rect class="lane" x="30" y="420" width="1340" height="150"/>
+  <rect class="lane" x="30" y="590" width="1340" height="110"/>
+  <rect class="lane" x="30" y="715" width="1340" height="115"/>
+
+  <!-- Lane titles -->
+  <text class="title" x="55" y="140">Layer 1  Ingestion (Burst-tolerant)</text>
+  <text class="title" x="55" y="300">Layer 2  Market Data (400+ assets, multi-exchange)</text>
+  <text class="title" x="55" y="450">Layer 3/4  NLP + Antigenic Event Intelligence</text>
+  <text class="title" x="55" y="620">Layer 5/6  Prediction + Orchestration/Risk</text>
+  <text class="title" x="55" y="745">Layer 7  Execution + Feedback Loop</text>
+
+  <!-- Layer 1 cards -->
+  <rect class="card" x="60" y="165" width="260" height="70"/>
+  <text class="text" x="80" y="195">Social/News Ingestion Agents</text>
+  <text class="muted" x="80" y="217">X, Telegram, blogs, RSS, news</text>
+
+  <rect class="pill" x="340" y="175" width="235" height="50"/>
+  <text class="text" x="360" y="203">Normalize " Dedupe " Enrich</text>
+
+  <rect class="card" x="595" y="165" width="250" height="70"/>
+  <text class="text" x="615" y="195">Streaming Backbone</text>
+  <text class="muted" x="615" y="217">topics: raw_content, nlp_signals</text>
+
+  <rect class="badge" x="865" y="165" width="485" height="70"/>
+  <text class="text" x="885" y="195">Hot Caches / Stores</text>
+  <text class="muted" x="885" y="217">Feature cache + idempotency keys + replay log</text>
+
+  <!-- Layer 2 cards -->
+  <rect class="card" x="60" y="325" width="260" height="60"/>
+  <text class="text" x="80" y="360">Market Data Agents</text>
+
+  <rect class="pill" x="340" y="325" width="375" height="60"/>
+  <text class="text" x="360" y="353">Trades/Quotes/Order Book ’ Microstructure</text>
+  <text class="muted" x="360" y="373">spread, imbalance, vol, regime features</text>
+
+  <rect class="card" x="735" y="325" width="250" height="60"/>
+  <text class="text" x="755" y="360">Streaming Backbone</text>
+  <text class="muted" x="755" y="380">topics: market_stream</text>
+
+  <rect class="badge" x="1005" y="325" width="345" height="60"/>
+  <text class="text" x="1025" y="360">Time Sync + Normalization</text>
+  <text class="muted" x="1025" y="380">cross-exchange alignment</text>
+
+  <!-- Layer 3/4 cards -->
+  <rect class="card" x="60" y="485" width="300" height="70"/>
+  <text class="text" x="80" y="515">NLP Agents</text>
+  <text class="muted" x="80" y="537">entities " stance " intent " novelty</text>
+
+  <rect class="card" x="385" y="485" width="330" height="70"/>
+  <text class="text" x="405" y="515">Antigenic Event Engine (Event Agents)</text>
+  <text class="muted" x="405" y="537">cluster/merge " suppress redundancy " lifecycle</text>
+
+  <rect class="pill" x="735" y="485" width="300" height="70"/>
+  <text class="text" x="755" y="515">Event State (Antigen)</text>
+  <text class="muted" x="755" y="537">incremental updates (no full recompute)</text>
+
+  <rect class="badge" x="1055" y="485" width="295" height="70"/>
+  <text class="text" x="1075" y="515">Event Store</text>
+  <text class="muted" x="1075" y="537">Redis/KeyDB + durable event log</text>
+
+  <!-- Layer 5/6 cards -->
+  <rect class="card" x="60" y="645" width="290" height="60"/>
+  <text class="text" x="80" y="680">Prediction Agents</text>
+  <text class="muted" x="80" y="700">dir " magnitude " vol " confidence</text>
+
+  <rect class="pill" x="370" y="645" width="260" height="60"/>
+  <text class="text" x="390" y="680">Online Feature Joiner</text>
+  <text class="muted" x="390" y="700">Event + Market + Metadata</text>
+
+  <rect class="card" x="650" y="645" width="320" height="60"/>
+  <text class="text" x="670" y="680">Model Server (Low-latency)</text>
+  <text class="muted" x="670" y="700">ONNX/CPU, warm pools, bounded batching</text>
+
+  <rect class="card" x="990" y="645" width="360" height="60"/>
+  <text class="text" x="1010" y="680">Orchestration / Risk Agents</text>
+  <text class="muted" x="1010" y="700">latency budget " gating " limits " kill switch</text>
+
+  <!-- Layer 7 cards -->
+  <rect class="card" x="60" y="770" width="280" height="45"/>
+  <text class="text" x="80" y="800">Execution Agent</text>
+
+  <rect class="pill" x="360" y="770" width="260" height="45"/>
+  <text class="text" x="380" y="800">Broker/Exchange API</text>
+
+  <rect class="card" x="640" y="760" width="350" height="65"/>
+  <text class="text" x="660" y="792">Monitoring + Attribution</text>
+  <text class="muted" x="660" y="812">PnL by event " drift " QA " replay</text>
+
+  <rect class="badge" x="1010" y="760" width="340" height="65"/>
+  <text class="text" x="1030" y="792">Data Lake / Warehouse</text>
+  <text class="muted" x="1030" y="812">training sets " backtests " audits</text>
+
+  <!-- Arrows: Layer 1 flow -->
+  <path class="arrow" d="M320 200 L340 200"/>
+  <path class="arrow" d="M575 200 L595 200"/>
+  <path class="arrowMuted" d="M845 200 L865 200"/>
+
+  <!-- Arrows: Layer 2 flow -->
+  <path class="arrow" d="M320 355 L340 355"/>
+  <path class="arrow" d="M715 355 L735 355"/>
+  <path class="arrowMuted" d="M985 355 L1005 355"/>
+
+  <!-- Arrows: Layer 3/4 flow -->
+  <path class="arrow" d="M210 250 L210 485"/>
+  <path class="arrow" d="M860 405 L860 485"/>
+  <path class="arrow" d="M360 520 L385 520"/>
+  <path class="arrow" d="M715 520 L735 520"/>
+  <path class="arrow" d="M1035 520 L1055 520"/>
+
+  <!-- Arrows: Layer 5/6 flow -->
+  <path class="arrow" d="M885 555 L885 645"/>
+  <path class="arrow" d="M205 705 L205 770"/>
+  <path class="arrow" d="M350 675 L370 675"/>
+  <path class="arrow" d="M630 675 L650 675"/>
+  <path class="arrow" d="M970 675 L990 675"/>
+
+  <!-- Arrows: Execution and feedback -->
+  <path class="arrow" d="M340 792 L360 792"/>
+  <path class="arrow" d="M620 792 L640 792"/>
+  <path class="arrowMuted" d="M990 792 L1010 792"/>
+  <path class="arrowMuted" d="M815 760 L815 705"/>
+  <text class="muted" x="830" y="735">feedback (quality, drift, PnL)</text>
+
+  <!-- Latency callouts -->
+  <rect class="pill" x="1080" y="110" width="270" height="42"/>
+  <text class="text" x="1100" y="137">End-to-end SLO: &lt;200ms p99</text>
+
+  <rect class="pill" x="1080" y="155" width="270" height="42"/>
+  <text class="muted" x="1100" y="181">Budgeted per hop + fallbacks</text>
+</svg>
